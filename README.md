@@ -85,10 +85,13 @@ _Coming soon: a shared board that every visitor plays on._
   The public github-readme-stats instance is rate-limited; swap the host for a
   self-hosted fork on Vercel (e.g. stats.adhi.fyi) once it is deployed.
 -->
+<!-- Disabled 2026-12-03: the public github-readme-stats host returned 503 (rate-limited).
+     Re-enable once a self-hosted copy runs on Vercel, e.g. stats.adhi.fyi:
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=RealAdhi&theme=aura&hide_border=true&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RealAdhi&theme=aura&hide_border=true&layout=compact" alt="Top languages" />
 </p>
+-->
 <img src="https://streak-stats.demolab.com/?user=RealAdhi&theme=aura&hide_border=true" alt="GitHub streak" />
 
 ---
@@ -96,9 +99,11 @@ _Coming soon: a shared board that every visitor plays on._
 <div align="center">
 
 <!-- PLACEHOLDER: self-hosted visitor counter, e.g. https://counter.adhi.fyi/RealAdhi/count.svg (no-store headers) -->
+<!-- Disabled 2026-12-03: visitcount.itsvg.in returned 404 for this id (old counter is gone).
+     Our own counter is designed in RealAdhi/oss-radar memory/profile-readme-research.md; add it here once live.
 <sub>You're visitor #</sub><br/>
-<!-- id kept as SS-AdhithyaSriram on purpose: it is only a counter key, and changing it resets the count -->
 <img src="https://visitcount.itsvg.in/api?id=SS-AdhithyaSriram&icon=0&color=0" alt="Visitor count" />
+-->
 
 <br/><br/>
 
