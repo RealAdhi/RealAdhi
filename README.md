@@ -1,25 +1,113 @@
-# 💫 About Me:
-Trying to do interesting stuff! Projects all here!
+<!--
+  readme-v2 draft. Sections marked PLACEHOLDER are wired up later
+  (self-hosted counter + minigame on Vercel). Nothing here needs secrets.
+-->
 
+<div align="center">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/thisisadhithyasriram) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/thisisadhithyasriram) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@adhirocks05) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@move_those_brain_cells) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:contact.adhithyasriram@gmail.com) 
+<!-- PLACEHOLDER: animated SVG header (self-hosted on Vercel, or readme-typing-svg for now) -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Adhithya+%F0%9F%91%8B;Trying+to+do+interesting+stuff;Agents+%C2%B7+MCP+%C2%B7+Go+%C2%B7+Python+%C2%B7+TypeScript" alt="Typing intro" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=plastic&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=plastic&logo=kotlin&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=plastic&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=plastic&logo=powershell&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=plastic&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=plastic&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=plastic&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=plastic&logo=anaconda&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=plastic&logo=.net&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=plastic&logo=nVIDIA&logoColor=green) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=plastic&logo=Flutter&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=plastic&logo=pnpm&logoColor=f69220) ![Rails](https://img.shields.io/badge/rails-%23CC0000.svg?style=plastic&logo=ruby-on-rails&logoColor=white) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=plastic&logo=radix-ui&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=plastic&logo=react-router&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=plastic&logo=svelte&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=plastic&logo=three.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=plastic&logo=WordPress&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=plastic&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=plastic&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=plastic&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=plastic&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=plastic&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=plastic&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=plastic&logo=dribbble&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=plastic&logo=framer&logoColor=blue) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=plastic&logo=inkscape&logoColor=080A13) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=plastic&logo=sketch&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=plastic&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=plastic&logo=bitwarden&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=plastic&logo=home-assistant&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=plastic&logo=notion&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=plastic&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=SS-AdhithyaSriram&theme=aura&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=SS-AdhithyaSriram&theme=aura&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SS-AdhithyaSriram&theme=aura&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+[![Website](https://img.shields.io/badge/adhi.fyi-000000?style=flat&logo=vercel&logoColor=white)](https://adhi.fyi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/thisisadhithyasriram)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white)](https://medium.com/@adhirocks05)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtube.com/@move_those_brain_cells)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/thisisadhithyasriram)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:contact.adhithyasriram@gmail.com)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=SS-AdhithyaSriram&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+</div>
+
+## 💫 About me
+
+Trying to do interesting stuff! These days that mostly means AI agents, the Model Context Protocol,
+and the plumbing underneath them: SDKs, sessions, tracing and tests.
+
+- 🔭 Building things at [adhi.fyi](https://adhi.fyi)
+- 🌱 Contributing to open-source agent tooling (see below)
+- 🎮 There's a game further down. Go on.
+
+## 🤝 Open-source contributions
+
+<!--
+  STATIC for now. Later generated by .github/workflows/contributions.yml, which runs
+  GET /search/issues?q=is:pr+author:RealAdhi+-user:RealAdhi and renders one avatar per org
+  (https://github.com/<org>.png?size=80) between the CONTRIBUTIONS markers.
+  Only list orgs/projects where a PR is merged, or clearly mark it "in review".
+
+  Generated list as of 2026-12-03 (open = in review):
+  - modelcontextprotocol/go-sdk#1566       open   internal/jsonrpc2: cancel notification handlers when the reader stops
+  - modelcontextprotocol/csharp-sdk#2065   open   Don't leak tool content or exception messages into span status
+  - google/adk-go#2778                     open   fix(session/database): order Get's SQLite events by instant
+  - Netflix/metaflow#3467                  open   test: verify Task.metadata_dict keeps latest attempt values
+  - razorpay/slashdocs#326                 open   fix(cli): finish the remaining #229 command checks
+-->
+<!-- CONTRIBUTIONS:START -->
+<p>
+  <a href="https://github.com/modelcontextprotocol/go-sdk/pulls?q=author%3ARealAdhi"><img src="https://github.com/modelcontextprotocol.png?size=80" width="44" height="44" alt="Model Context Protocol" title="modelcontextprotocol: Go SDK, C# SDK" /></a>&nbsp;
+  <a href="https://github.com/google/adk-go/pulls?q=author%3ARealAdhi"><img src="https://github.com/google.png?size=80" width="44" height="44" alt="Google" title="google/adk-go" /></a>&nbsp;
+  <a href="https://github.com/Netflix/metaflow/pulls?q=author%3ARealAdhi"><img src="https://github.com/Netflix.png?size=80" width="44" height="44" alt="Netflix" title="Netflix/metaflow" /></a>&nbsp;
+  <a href="https://github.com/razorpay/slashdocs/pulls?q=author%3ARealAdhi"><img src="https://github.com/razorpay.png?size=80" width="44" height="44" alt="Razorpay" title="razorpay/slashdocs" /></a>
+</p>
+
+| Project | What | Status |
+| --- | --- | --- |
+| [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk/pull/1566) | Cancel notification handlers when the JSON-RPC reader stops | 🟡 in review |
+| [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk/pull/2065) | Keep tool content and exception messages out of span status | 🟡 in review |
+| [google/adk-go](https://github.com/google/adk-go/pull/2778) | Order SQLite session events by instant across UTC offsets | 🟡 in review |
+| [Netflix/metaflow](https://github.com/Netflix/metaflow/pull/3467) | Test that `Task.metadata_dict` keeps the latest attempt's values | 🟡 in review |
+| [razorpay/slashdocs](https://github.com/razorpay/slashdocs/pull/326) | CLI usage-error exit codes and write-error handling | 🟡 in review |
+<!-- CONTRIBUTIONS:END -->
+
+## 🛠️ Stack
+
+<!-- Trimmed from ~70 badges to what I actually reach for. Full list lives on adhi.fyi. -->
+<p>
+  <img src="https://skillicons.dev/icons?i=go,py,ts,rust,cs,c&perline=12" alt="Go, Python, TypeScript, Rust, C#, C" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,fastapi,postgres,supabase&perline=12" alt="React, Next.js, Tailwind, FastAPI, Postgres, Supabase" /><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,docker,cloudflare,vercel,gcp,figma&perline=12" alt="PyTorch, Docker, Cloudflare, Vercel, GCP, Figma" />
+</p>
+
+## 🎮 Play a move
+
+<!--
+  PLACEHOLDER: minigame.
+  Plan: a Vercel function renders the board as an SVG (Cache-Control: no-store),
+  each cell links to /api/game/move?cell=N which updates shared state (Upstash Redis)
+  and 302-redirects back to this profile. No Actions secrets, no README commits per move.
+  See the private research notes for the full design.
+-->
+_Coming soon: a shared board that every visitor plays on._
+
+## 📊 Stats
+
+<!--
+  Username fixed: was SS-AdhithyaSriram (old account), now RealAdhi.
+  The public github-readme-stats instance is rate-limited; swap the host for a
+  self-hosted fork on Vercel (e.g. stats.adhi.fyi) once it is deployed.
+-->
+<!-- Disabled 2026-12-03: the public github-readme-stats host returned 503 (rate-limited).
+     Re-enable once a self-hosted copy runs on Vercel, e.g. stats.adhi.fyi:
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RealAdhi&theme=aura&hide_border=true&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RealAdhi&theme=aura&hide_border=true&layout=compact" alt="Top languages" />
+</p>
+-->
+<img src="https://streak-stats.demolab.com/?user=RealAdhi&theme=aura&hide_border=true" alt="GitHub streak" />
 
 ---
-[![](https://visitcount.itsvg.in/api?id=SS-AdhithyaSriram&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/thisisadhithyasriram) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/thisisadhithyasriram) 
+<div align="center">
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- PLACEHOLDER: self-hosted visitor counter, e.g. https://counter.adhi.fyi/RealAdhi/count.svg (no-store headers) -->
+<!-- Disabled 2026-12-03: visitcount.itsvg.in returned 404 for this id (old counter is gone).
+     Our own counter is designed in RealAdhi/oss-radar memory/profile-readme-research.md; add it here once live.
+<sub>You're visitor #</sub><br/>
+<img src="https://visitcount.itsvg.in/api?id=SS-AdhithyaSriram&icon=0&color=0" alt="Visitor count" />
+-->
+
+<br/><br/>
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/thisisadhithyasriram)
+[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=flat&logo=paypal&logoColor=white)](https://paypal.me/thisisadhithyasriram)
+
+</div>
