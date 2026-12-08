@@ -19,8 +19,7 @@
 
 ## 💫 About me
 
-Trying to do interesting stuff! These days that mostly means AI agents, the Model Context Protocol,
-and the plumbing underneath them: SDKs, sessions, tracing and tests.
+Trying to do interesting stuff! Nowadays that's mostly Agents, MCP, Bio-CT-Reconstruction pipelines, and Image manipulation techniques!
 
 - 🔭 Building things at [adhi.fyi](https://adhi.fyi)
 - 🌱 Contributing to open-source agent tooling (see below)
@@ -70,17 +69,6 @@ and the plumbing underneath them: SDKs, sessions, tracing and tests.
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,fastapi,postgres,supabase&perline=12" alt="React, Next.js, Tailwind, FastAPI, Postgres, Supabase" /><br/>
   <img src="https://skillicons.dev/icons?i=pytorch,docker,cloudflare,vercel,gcp,figma&perline=12" alt="PyTorch, Docker, Cloudflare, Vercel, GCP, Figma" />
 </p>
-
-## 🎮 Play a move
-
-<!--
-  PLACEHOLDER: minigame.
-  Plan: a Vercel function renders the board as an SVG (Cache-Control: no-store),
-  each cell links to /api/game/move?cell=N which updates shared state (Upstash Redis)
-  and 302-redirects back to this profile. No Actions secrets, no README commits per move.
-  See the private research notes for the full design.
--->
-_Coming soon: a shared board that every visitor plays on._
 
 ## 📊 Stats
 
