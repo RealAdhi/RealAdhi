@@ -46,16 +46,20 @@ and the plumbing underneath them: SDKs, sessions, tracing and tests.
   <a href="https://github.com/modelcontextprotocol/go-sdk/pulls?q=author%3ARealAdhi"><img src="https://github.com/modelcontextprotocol.png?size=80" width="44" height="44" alt="Model Context Protocol" title="modelcontextprotocol: Go SDK, C# SDK" /></a>&nbsp;
   <a href="https://github.com/google/adk-go/pulls?q=author%3ARealAdhi"><img src="https://github.com/google.png?size=80" width="44" height="44" alt="Google" title="google/adk-go" /></a>&nbsp;
   <a href="https://github.com/Netflix/metaflow/pulls?q=author%3ARealAdhi"><img src="https://github.com/Netflix.png?size=80" width="44" height="44" alt="Netflix" title="Netflix/metaflow" /></a>&nbsp;
-  <a href="https://github.com/razorpay/slashdocs/pulls?q=author%3ARealAdhi"><img src="https://github.com/razorpay.png?size=80" width="44" height="44" alt="Razorpay" title="razorpay/slashdocs" /></a>
+  <a href="https://github.com/razorpay/slashdocs/pulls?q=author%3ARealAdhi"><img src="https://github.com/razorpay.png?size=80" width="44" height="44" alt="Razorpay" title="razorpay/slashdocs" /></a>&nbsp;
+  <a href="https://github.com/TomographicImaging/CIL/pulls?q=author%3ARealAdhi"><img src="https://github.com/TomographicImaging.png?size=80" width="44" height="44" alt="CIL" title="TomographicImaging/CIL" /></a>&nbsp;
+  <a href="https://github.com/mantidproject/mantidimaging/pulls?q=author%3ARealAdhi"><img src="https://github.com/mantidproject.png?size=80" width="44" height="44" alt="Mantid Imaging" title="mantidproject/mantidimaging" /></a>
 </p>
 
 | Project | What | Status |
 | --- | --- | --- |
-| [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk/pull/1566) | Cancel notification handlers when the JSON-RPC reader stops | 🟡 in review |
+| [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk/pull/1566) | Cancel notification handlers when the JSON-RPC reader stops | 🟢 merged |
 | [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk/pull/2065) | Keep tool content and exception messages out of span status | 🟡 in review |
 | [google/adk-go](https://github.com/google/adk-go/pull/2778) | Order SQLite session events by instant across UTC offsets | 🟡 in review |
 | [Netflix/metaflow](https://github.com/Netflix/metaflow/pull/3467) | Test that `Task.metadata_dict` keeps the latest attempt's values | 🟡 in review |
 | [razorpay/slashdocs](https://github.com/razorpay/slashdocs/pull/326) | CLI usage-error exit codes and write-error handling | 🟡 in review |
+| [TomographicImaging/CIL](https://github.com/TomographicImaging/CIL/pulls?q=author%3ARealAdhi) | Lower-memory ZEISS flatfield correction; early stopping with PDHG | 🟡 in review |
+| [mantidproject/mantidimaging](https://github.com/mantidproject/mantidimaging/pull/3312) | Disable the Median GPU option on CPU-only setups | 🟡 in review |
 <!-- CONTRIBUTIONS:END -->
 
 ## 🛠️ Stack
