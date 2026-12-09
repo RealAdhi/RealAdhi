@@ -14,8 +14,6 @@ I'm Adhi, an indie builder in Bangalore. I study computer science at **PES Unive
 
 Right now I'm building [curated.cv](https://curated.cv) and [ad-dock](https://adhi.fyi/addock), and sending pull requests to open-source projects around MCP and AI agents.
 
-<sub><samp>→ <a href="https://adhi.fyi">adhi.fyi</a></samp></sub>
-
 <br />
 
 ### <samp>PROJECTS</samp>
@@ -48,15 +46,7 @@ Finds and ranks open case competitions and hackathons against a team's profile.
 
 <br />
 
-### <samp>WRITING</samp>
-
-I'm starting a blog at [adhi.fyi/blog](https://adhi.fyi/blog). It'll mostly be what I learn building things, shipping them, and poking around open source. Until then, I'm on [Medium](https://medium.com/@adhirocks05) and [YouTube](https://www.youtube.com/@move_those_brain_cells).
-
-<br />
-
 ### <samp>CONTACT</samp>
-
-Building something, hiring, or want to talk shop? Email is best.
 
 **[contact.adhithyasriram@gmail.com](mailto:contact.adhithyasriram@gmail.com)**
 
@@ -65,6 +55,5 @@ Building something, hiring, or want to talk shop? Email is best.
 <a href="https://www.linkedin.com/in/thisisadhithyasriram">LinkedIn</a> ·
 <a href="https://x.com/thisisadhithyasriram">X</a> ·
 <a href="https://www.instagram.com/thisisadhithyasriram">Instagram</a> ·
-<a href="https://www.youtube.com/@move_those_brain_cells">YouTube</a> ·
-<a href="https://medium.com/@adhirocks05">Medium</a>
+<a href="https://www.youtube.com/@move_those_brain_cells">YouTube</a>
 </samp></sub>
