@@ -6,49 +6,33 @@
 <a href="https://adhi.fyi">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <img src="assets/header-light.svg" width="100%" alt="Adhithya Sriram. I build small, useful software and ship it in public." />
+    <img src="assets/header-light.svg" width="100%" alt="Adhithya Sriram. I build systems/automations that enable me to live freely" />
   </picture>
 </a>
 
-I'm Adhi, an indie builder in Bangalore. I study computer science at **PES University** and business at **IIM Bangalore**, so I care as much about why someone would use a thing as how it's built.
-
-Right now I'm building [curated.cv](https://curated.cv) and [ad-dock](https://adhi.fyi/addock), and sending pull requests to open-source projects around MCP and AI agents.
-
+I'm Adhi, an indie dev based in #NammaBengaluru.
+I'm a Major in CS at **PES University** and digital business at **IIM Bangalore**
+Right now I'm building [curated.cv](https://curated.cv) and [ad-dock](https://adhi.fyi/addock), and pushin OSS contribution PR's on AI/MCP development layers, BioMedicial Imaging and DevTools!
 <br />
 
 ### <samp>PROJECTS</samp>
 
 **[curated.cv](https://curated.cv)**<br />
-A career context graph that turns everything you've done into a sharp one-page resume.
+curate THE best version of you, for a job. (Supermemory + clean and responsive interfaces + amazing resume templates)
 
 **[ad-dock](https://adhi.fyi/addock)** <kbd>live</kbd><br />
-Tiny, privacy-friendly ad slots for indie sites. Built for my own sites first.
+Easy, free, customizable ads middleware for indie sites. 
 
 **[Statement scrubber](https://adhi.fyi/statements)** <kbd>soon</kbd><br />
-A private bank-statement analyser that runs 100% in your browser.
-
-**[PESUmate+](https://github.com/RealAdhi/pesumate-plus)**<br />
-My fork of PESUmate, the Chrome extension for bulk-downloading PESU Academy slides. Working on V2.
+fully private spend analysis with interactive infographics
 
 **OpenGameVPN**<br />
-A one-click Chrome extension that toggles a local OpenVPN tunnel for casual browser gaming.
+Simple OpenVPN extension to help me play online games on college wifi (lol)
 
 **casecomp-engine**<br />
-Finds and ranks open case competitions and hackathons against a team's profile.
+Automated engine that discovers, ranks, curates, registers, and solves business case competitions in #adhistyle
 
 <br />
-
-### <samp>NOW</samp>
-
-- Building curated.cv and ad-dock.
-- Finishing CS at PES University and a BBA at IIM Bangalore.
-- Sending PRs to MCP SDKs and agent tooling.
-
-<br />
-
-### <samp>CONTACT</samp>
-
-**[contact.adhithyasriram@gmail.com](mailto:contact.adhithyasriram@gmail.com)**
 
 <sub><samp>
 <a href="https://adhi.fyi">adhi.fyi</a> ·
