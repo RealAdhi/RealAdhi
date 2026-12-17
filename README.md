@@ -1,17 +1,9 @@
-<!--
-  readme-v3: mirrors adhi.fyi ("quiet" direction). Copy comes from adhi-fyi/lib/site.ts;
-  keep the two in step. Header art lives in assets/ (light + dark).
--->
+Hey, 
 
-<a href="https://adhi.fyi">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <img src="assets/header-light.svg" width="100%" alt="Adhithya Sriram. I build systems/automations that enable me to live freely" />
-  </picture>
-</a>
+I'm Adhi, an indie dev based in #NammaBengaluru. I build systems/automations that enable me to live freely
 
-I'm Adhi, an indie dev based in #NammaBengaluru.
 I'm a Major in CS at **PES University** and digital business at **IIM Bangalore**
+
 Right now I'm building [curated.cv](https://curated.cv) and [ad-dock](https://adhi.fyi/addock), and pushin OSS contribution PR's on AI/MCP development layers, BioMedicial Imaging and DevTools!
 <br />
 
