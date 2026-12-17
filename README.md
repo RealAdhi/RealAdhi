@@ -3,7 +3,9 @@ Hey,
 I'm Adhi, an indie dev based in #NammaBengaluru.
 I Major in CS at **PES University** and digital business at **IIM Bangalore**
 
-Right now I'm building [curated.cv](https://curated.cv) and [ad-dock](https://adhi.fyi/addock), and pushing OSS contribution PR's on AI/MCP development layers, BioMedicial Imaging and DevTools!
+Right now I'm at [InMobi](https://www.inmobi.com/)/[Glance](https://glance.com/) as a Founder's Associate to [Piyush Shah](https://www.inmobi.com/company/leadership/piyush-shah).
+I'm also building [curated.cv](https://curated.cv) and [ad-dock](https://adhi.fyi/addock),
+while pushing OSS PR's on AI/MCP development layers, BioMedicial Imaging and DevTool Projects!
 
 
 ### <samp>PROJECTS</samp>
