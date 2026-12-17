@@ -10,14 +10,22 @@ while pushing OSS PR's on AI/MCP development layers, BioMedicial Imaging and Dev
 
 ### <samp>PROJECTS</samp>
 
-**[curated.cv](https://curated.cv)**<br />
-curate THE best version of you for a job resume. (mem0 + easy UI + kickass templates)
-
-**[ad-dock](https://adhi.fyi/addock)** <kbd>live</kbd><br />
-Easy, free, customizable ads middleware for indie sites. 
-
-**[Statement scrubber](https://adhi.fyi/statements)** <kbd>soon</kbd><br />
-fully private spend analysis with interactive infographics
+<table>
+  <tr>
+    <td valign="top" width="33%">
+      <strong><a href="https://curated.cv">curated.cv</a></strong><br />
+      curate THE best version of you for a job. (mem0 + easy UI + kickass templates)
+    </td>
+    <td valign="top" width="33%">
+      <strong><a href="https://adhi.fyi/addock">ad-dock</a></strong> <kbd>live</kbd><br />
+      Easy, free, customizable ads middleware for indie sites.
+    </td>
+    <td valign="top" width="33%">
+      <strong><a href="https://adhi.fyi/statements">Statement scrubber</a></strong> <kbd>soon</kbd><br />
+      fully private spend analysis with interactive infographics
+    </td>
+  </tr>
+</table>
 
 **OpenGameVPN**<br />
 Simple OpenVPN extension to help me play online games on college wifi (lol)
