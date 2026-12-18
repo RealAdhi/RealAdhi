@@ -21,7 +21,7 @@ while pushing OSS PR's on AI/MCP development layers, BioMedicial Imaging and Dev
       Easy, free, customizable ads middleware for indie sites.
     </td>
     <td valign="top" width="33%">
-      <strong><a href="https://adhi.fyi/statements">Statement scrubber</a></strong> <kbd>soon</kbd><br />
+      <strong><a href="https://adhi.fyi/statements">Statement scrubber</a></strong> <br />
       fully private spend analysis with interactive infographics
     </td>
   </tr>
