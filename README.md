@@ -17,7 +17,7 @@ while pushing OSS PR's on AI/MCP development layers, BioMedicial Imaging and Dev
       curate THE best version of you for a job. (mem0 + easy UI + kickass templates)
     </td>
     <td valign="top" width="33%">
-      <strong><a href="https://adhi.fyi/addock">ad-dock</a></strong> <kbd>live</kbd><br />
+      <strong><a href="https://adhi.fyi/addock">ad-dock</a></strong> <br />
       Easy, free, customizable ads middleware for indie sites.
     </td>
     <td valign="top" width="33%">
